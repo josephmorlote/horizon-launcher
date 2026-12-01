@@ -1,146 +1,159 @@
 ![Horizon](logo.png)
 
-# Horizon — a launcher for Fire TV
+# Horizon
 
-A calm, design-led home screen for Amazon Fire TV sticks, with nine themes:
+**A calm, design-led home screen for Amazon Fire TV.**
 
-- **Editorial** — every app a magazine cover: your own photos, a library of cover styles (Masthead, Split, Interview, Quarterly, Monograph, Objects, Plate, Guide…), one typography across every page, and an always-on slideshow
-- **Passive** — a quiet page of words over a carousel of photographs that open as you move, with a clock chip that becomes a Now Playing card
-- **Swatch** — your apps as a mosaic of paint-swatch colour blocks, with a clock hero, colour presets and seasons
-- **Tile** — the same idea as rounded colour cards with gaps, like a palette sheet
-- **Tabs** — bright stacked tabs with big bold names that open as you move
-- **Scroll** — a quiet list of names beside big grainy gradient art (or your own gradients)
-- **Classic** — a full-screen photo with a dock of apps
-- **Dots** — a dot-matrix screen where light follows you
-- **Onyx** — pure black and hairlines: a ruled grid of names where the one you're on turns white
-- **Syntax** — your apps as a file in a code editor, in Tokyo Night, Dracula, Nord, Catppuccin and more
-- **Halloween** — one video of your choice, full screen and looping (a party backdrop), with what's playing; Select opens Spotify
+Horizon replaces the busy, ad-filled Fire TV home with something that feels like a living room, not a shop window. A slow light drifting in each app's colours. A magazine cover for every app. A quiet page of words. Type set with care, motion that takes its time, and nothing trying to sell you anything.
 
-Each theme has its own colours, type and options, and **Saved Looks** to keep a setup and switch back to it any time.
+It arrives fully set up and ready to use, and every detail can be changed: colours, type, glass, light, motion, even how Settings itself opens.
 
-Horizon arrives fully set up: it comes with a full set of photos, gradients and the Halloween video built in, and starts with the same themes, colours, pages and favourites as the original setup. Change anything in Settings.
+> **Install from the Fire TV with Downloader code `9379510`.**
 
-Works on Fire TV devices running **Fire OS** (Fire TV Stick 4K / 4K Max, Lite, Cube and similar).
-It does **not** work on Vega OS devices (some 2025 models such as the Fire TV Stick 4K Select).
+![Ambient](screenshots/ambient.png)
+
+| | |
+|---|---|
+| ![Ambient in Ember](screenshots/ambient-ember.png) | ![Hearth in the evening](screenshots/hearth.png) |
+| **Ambient** with the Ember colour vibe | **Hearth** in its evening mode |
+| ![Star](screenshots/star.png) | ![Ambient, Purest Dark](screenshots/ambient-dark.png) |
+| **Star**, after Polestar | **Ambient** in Purest Dark |
+
+---
+
+## The themes
+
+Each theme is its own world, with its own colours, type and options. **Saved Looks** keep a setup so you can switch back to it any time.
+
+**Light and calm**
+- **Ambient** (the default): a slow, living light in each app's colours, with one name set large. Glass or gradient titles, film grain, Color Vibes, and Purest Light or Purest Dark when you want no colour at all.
+- **Hearth**: Ambient made cozy. Linen, sage, candlelight and fireside palettes, a warm serif, and evening versions designed for a dark room.
+- **Star**: calm and exact, after Polestar. One monochrome page, fine hairlines, a light sans and a numbered index.
+
+**Photographs and print**
+- **Editorial**: every app a magazine cover, with your photos and a library of cover styles.
+- **Passive**: a quiet page of words over a carousel of photographs.
+- **Folio**: a numbered index on warm paper beside a mounted print.
+- **Profile**: a row of arched windows holding your photographs.
+- **Window**: each app a print set into the screen.
+- **Classic**: a full-screen photo with a dock of apps.
+
+**Colour and type**
+- **Scroll**: a list of names beside slowly turning gradient art.
+- **Swatch** and **Tile**: your apps as paint swatches or palette cards, solid or each with its own moving light.
+- **Tabs**: bright stacked tabs with big, bold names.
+- **Onyx**: pure black and hairlines.
+- **Syntax**: your apps as a file in a code editor (Tokyo Night, Dracula, Nord, Catppuccin…).
+- **Dots**: a dot-matrix screen where light follows you.
+- **Halloween**: one looping video as a party backdrop.
+
+## What makes it feel good
+
+- **Living light.** Ambient and Hearth draw a soft, drifting light behind everything, tuned to run smoothly on a Fire TV Stick.
+- **Titles with motion.** Typewriter, Split, Cascade, Ink and more. Each new slide types or builds its name in, header first, from the side the text is set against.
+- **Now Playing.** When Spotify plays, the home screen changes to the song with the same motion as the titles. The greeting gives way to the song, and the artist and cover follow. Long titles shrink to fit.
+- **Glass and gradient type.** Frosted, Clear, Smoked, Tinted and Prism glass, with a Show-Through level, and the small text can match.
+- **Dark Mode per theme**, designed rather than dimmed. **Night Mode** dims everything for a dark room.
+- **A daily word or quote** that swaps with the date.
+- **Wake animations** when the TV comes on, in a choice of styles.
+- **Settings that are easy to get around.** Grouped folders like a phone's settings, opening where you left them, with the TV's Wi-Fi, memory, heat and storage always in view.
+
+Works on Fire TV devices running **Fire OS** (Fire TV Stick 4K / 4K Max, Lite, Cube and similar). It does **not** work on Vega OS devices (some 2025 models such as the Fire TV Stick 4K Select).
 
 ---
 
 ## Install (about 2 minutes, no computer needed)
 
-> **Downloader code: 9379510**
-
 1. On the Fire TV, open the **Appstore**, search for **Downloader** (by AFTVnews) and install it.
-2. Go to **Settings → My Fire TV → About** and click the device name 7 times to turn on Developer Options.
+2. Go to **Settings → My Fire TV → About** and press Select on the device name 7 times to turn on Developer Options.
 3. In **Settings → My Fire TV → Developer Options → Install unknown apps**, turn **Downloader** on.
-4. Open Downloader and enter the code **9379510** (or this address, which does the same thing):
+4. Open Downloader and enter the code **9379510**, or this address, which does the same thing:
 
    ```
    https://github.com/josephmorlote/horizon-launcher/releases/latest/download/Horizon.apk
    ```
 
-5. Choose **Install**, then **Open**. The code and link always point to the newest version, so use them again to update.
+5. Choose **Install**, then **Open**.
+
+Horizon opens in **Ambient**, fully set up. Press **Left** on the home screen to open Settings.
 
 ## Make Horizon your home screen (one click, no computer)
 
-This makes the **Home button** open Horizon, makes the Fire TV **start on Horizon** whenever it's switched on,
-and switches on **Now Playing**, all in one go from the TV:
+This makes the **Home button** open Horizon, makes the Fire TV **start on Horizon** whenever it's switched on, and turns on **Now Playing**, all from the TV:
 
 1. Turn on **Settings → My Fire TV → Developer Options → ADB Debugging**.
-   (No Developer Options? Go to **My Fire TV → About** and press Select on the device name 7 times.)
-2. In Horizon, open **Settings → Home Button Setup → Set Up Home Button**.
-3. A box **"Allow USB debugging?"** appears on the TV: tick **Always allow** and choose **Allow**.
-4. It shows each step as it goes and finishes with **Done**. Press Home to try it. You can turn ADB Debugging off again.
+2. In Horizon, open **Settings → Home Button → Home Button Setup → Set Up Home Button**.
+3. A box **"Allow USB debugging?"** appears: tick **Always allow** and choose **Allow**.
+4. It shows each step and finishes with **Done**. Press Home to try it. You can turn ADB Debugging off again afterwards.
 
-If something's not right, the page says what (and the **Check** rows below it show ADB Debugging, the helper and
-Now Playing at a glance). If the "Allow" box never appeared or you chose Cancel, turn ADB Debugging off and on, then
-choose Set Up Home Button again.
+If the "Allow" box never appeared or you chose Cancel, turn ADB Debugging off and on, then choose Set Up Home Button again. The **Check** rows on that page show at a glance whether everything is working.
 
 ## Updating
 
-**Settings → Check for Updates** finds the newest Horizon and installs it from the TV. Your themes, Saved Looks,
-favourites and photos stay as they are. (With **Download Updates Automatically** on, new versions download quietly
-and wait there for you.) The Downloader code above always gets the newest version too.
+Horizon checks for a new version every time the Fire TV restarts, and offers it the next time you open Settings. You can also check any time in **Settings → System → Check for Updates**, or use the Downloader code again: it always gets the newest version.
 
-**Or set up the Home button with a computer:**
+Your themes, Saved Looks, favourites and photos stay as they are. Once in a while a version updates the default look; its release notes say so.
 
-Fire OS doesn't let apps replace the Amazon home screen directly. Horizon uses a small helper
-(an accessibility service) that brings Horizon forward whenever the Amazon home screen appears.
-Fire OS hides it from the TV's Accessibility menu, so it's switched on with ADB from a computer:
+## Getting around
 
-1. On the Fire TV: **Developer Options → ADB Debugging → On**. Note the IP address under
-   **Settings → My Fire TV → About → Network**.
-2. On a computer, install Google's [Android platform-tools](https://developer.android.com/tools/releases/platform-tools)
-   and run (replace `192.168.1.50` with the Fire TV's address, and allow the prompt that appears on the TV):
+- **Left** on the home screen opens **Settings**. **Back** goes up a level; **Left and Right** change a value.
+- Hold **Select** (or press **Menu**) on any app for its options: change photo or colour, favourite, rearrange, hide, app info, uninstall.
+- **Settings → Look** holds everything about the theme you're on: its light, title, colours and Now Playing.
+- **Add Photos from Phone** (Settings → Look) shows a QR code: scan it on a phone on the same Wi-Fi to send your own pictures.
 
-   ```
-   adb connect 192.168.1.50:5555
-   adb shell pm grant com.horizon.launcher android.permission.WRITE_SECURE_SETTINGS
-   adb shell settings put secure enabled_accessibility_services com.horizon.launcher/com.horizon.launcher.override.HomeOverrideService
-   adb shell settings put secure accessibility_enabled 1
-   ```
+## Optional extras
 
-   The first command lets Horizon switch its helper back on by itself if a Fire OS update turns it off.
-   (If you use another launcher's helper, such as Projectivy's, this replaces it.)
-3. Press Home. Turn **ADB Debugging** back off when you're done if you like.
+### Remote buttons
 
-### Optional: show what's playing
+**Settings → Remote Buttons** lets the remote's app buttons open apps you choose, and teaches Horizon other buttons (Menu, Rewind, Fast Forward, the gear and more) to open Settings, go Home, cast or open any app.
 
-```
-adb shell cmd notification allow_listener com.horizon.launcher/com.horizon.launcher.media.NowPlayingListener
-```
-
-While music plays, every theme shows the song, artist and cover art; it goes back to normal when you pause.
-This lets Horizon see the current song and whether it's playing; it doesn't read your notifications.
-
-### Optional: choose what the remote's app buttons open
+The app buttons and the gear are handled by Fire OS itself, so Horizon needs permission to see those presses. Home Button Setup grants it; or, from a computer:
 
 ```
 adb shell pm grant com.horizon.launcher android.permission.READ_LOGS
 ```
 
-Then restart the Fire TV, and pick an app for each button under **Settings → Remote Buttons**.
-Fire OS handles those four buttons itself, so Horizon has to watch the system log to see a press;
-this permission allows that. The app printed on the button still starts for a moment before yours takes over.
-
-### Optional: tune up the Fire TV itself
-
-**Settings → System → Device Tune-Up** shows which of Amazon's background services are on, frees memory,
-and can block Fire OS updates by DNS (with a free NextDNS profile). On older Fire OS versions it can also
-turn Amazon's ads, tracking, Live TV, Alexa voice and the system updater off from the TV.
-
-Newer Fire OS versions don't let any app on the TV do that last part. For those, use a Windows PC on the same Wi-Fi once:
-
-1. On the Fire TV, turn on **Developer Options → ADB Debugging**. Device Tune-Up shows the TV's address.
-2. Download **Tune Up Fire TV.cmd** and **tune-up-firetv.ps1** from this page into one folder.
-3. Double-click **Tune Up Fire TV.cmd**, type the TV's address, and answer the questions. It fetches Google's adb tool by itself.
-4. On the TV, choose **Allow** when it asks about USB debugging.
-
-Nothing is uninstalled: running it again and choosing "put everything back" (or a factory reset) restores everything.
+Then restart the Fire TV.
 
 ### Cast from a computer (any browser, nothing to install)
 
 1. On the TV, open Horizon's **AirPlay** tile and choose **Cast from Computer**. It shows a 6-digit code.
-2. On the computer (same Wi-Fi), open **https://josephmorlote.github.io/horizon-launcher/cast** in any browser (Chrome, Edge, Firefox, Zen…) and type the code.
-3. Choose **Share screen**, then **Entire screen** or one window. Press **Select** on the remote to switch between the whole picture and filling the TV.
+2. On a computer on the same Wi-Fi, open **https://josephmorlote.github.io/horizon-launcher/cast** and type the code.
+3. Choose **Share screen**. Press **Select** on the remote to switch between the whole picture and filling the TV.
 
-Sound comes along from Chrome and Edge (tick "Share system audio"); Firefox-based browsers send the picture only.
-The page and the TV find each other through PeerJS's free public service; the picture itself goes directly over your home network.
-Windows' own Ctrl+K casting can't reach any app on a Fire TV, which is why this uses the browser instead.
+Sound comes along from Chrome and Edge (tick "Share system audio"). The picture goes directly over your home network.
 
-## Tips
+### Tune up the Fire TV
 
-- Hold **Select** (or press **Menu**) on any app for options: Edit Page / Change Photo, colour, favourites, rearrange, hide, app info, uninstall.
-- Press **Left** from the home view to open **Settings** (turn this off in Settings if you prefer). Settings only shows what applies to your theme.
-- **Your own pictures:** Editorial, Passive, Scroll and Window use photos and gradients you add yourself (Settings → About explains how). Every image picker has filters at the top (flowers, mountains, sea, warm, dark…).
-- **Photos from your phone:** Settings → Look → **Add Photos from Phone** shows a QR code. Scan it with a phone on the same Wi-Fi and choose pictures; they appear under the **Personal** filter in every image picker. The TV only listens while that page is open, and only on your home network.
-- **Settings** opens where you left it, with the TV's Wi-Fi, memory, heat and storage always shown at the top.
-- **Dark Mode** (top of Settings) gives each theme its own dark design. **Night Mode** just dims the screen.
-- Horizon only goes online to check GitHub for updates.
-- Horizon returns to its home view on every Home press.
+**Settings → System → Device Tune-Up** shows which of Amazon's background services are running, frees memory, and can block Fire OS updates by DNS. On newer Fire OS versions some of this needs a Windows PC once:
+
+1. Turn on **Developer Options → ADB Debugging** on the TV. Device Tune-Up shows the TV's address.
+2. Download **Tune Up Fire TV.cmd** and **tune-up-firetv.ps1** from this page into one folder.
+3. Double-click **Tune Up Fire TV.cmd**, type the TV's address and answer the questions.
+4. On the TV, choose **Allow** when it asks about USB debugging.
+
+Nothing is uninstalled: run it again and choose "put everything back" to restore it all.
+
+### Set up the Home button with a computer instead
+
+Fire OS doesn't let apps replace the Amazon home screen directly, so Horizon uses a small helper (an accessibility service) that brings Horizon forward whenever the Amazon home appears. With [Android platform-tools](https://developer.android.com/tools/releases/platform-tools), and the TV's address in place of `192.168.1.50`:
+
+```
+adb connect 192.168.1.50:5555
+adb shell pm grant com.horizon.launcher android.permission.WRITE_SECURE_SETTINGS
+adb shell settings put secure enabled_accessibility_services com.horizon.launcher/com.horizon.launcher.override.HomeOverrideService
+adb shell settings put secure accessibility_enabled 1
+adb shell cmd notification allow_listener com.horizon.launcher/com.horizon.launcher.media.NowPlayingListener
+```
+
+The last line turns on Now Playing. It lets Horizon see the current song and whether it's playing; it doesn't read your notifications.
+
+## Privacy
+
+Horizon only goes online to check GitHub for updates (and, if you use it, Cast from Computer). It shows no ads and collects nothing.
 
 ## Credits & licences
 
-- Classic's built-in wallpaper photos are from Wikimedia Commons (CC BY-SA / CC0 / Free Art License);
-  each photographer is credited on screen and in **Settings → About**.
-- Fonts: Instrument Serif by Rodrigo Fuenzalida & Jordan Egstad, SIL Open Font License 1.1.
-- Horizon isn't affiliated with Amazon, Apple or any app shown on it.
+- Classic's built-in wallpaper photos are from Wikimedia Commons (CC BY-SA / CC0 / Free Art License); each photographer is credited on screen and in **Settings → About**.
+- Fonts: Instrument Serif by Rodrigo Fuenzalida & Jordan Egstad, and the other typefaces listed in Settings → About, under the SIL Open Font License 1.1.
+- Horizon isn't affiliated with Amazon, Apple, Polestar or any app shown on it.
